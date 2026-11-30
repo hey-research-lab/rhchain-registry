@@ -196,7 +196,7 @@ web app's own JavaScript, the source is the app's URL and the notes say so. Laun
 
 **Left out until someone can cite a public source** (contributions welcome):
 
-- Robinhood's stock-token factory. Robinhood's documentation describes a Stock Token API that
+- Robinhood's Stock Token factory. Robinhood's documentation describes a Stock Token API that
   lists token deployments, but no public page found names a factory contract.
 - A third hood.fun launch contract, the EasyA Kickstart and Hoodit launchers, a newer Long.xyz
   factory proxy and the Pons launch-and-buy router: HEY's own research reads them from the
