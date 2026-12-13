@@ -32,6 +32,12 @@
       "role": "auction-factory",
       "name": "ContinuousClearingAuctionFactory"
     },
+    "0x02c618481f48159aa40c7d081b387056d0df20cc": {
+      "id": "goton",
+      "type": "launchpad",
+      "role": "other",
+      "name": "GotonV4Hook"
+    },
     "0x0889b4cbbb5a8ca2a722734c147fd5a8d956d863": {
       "id": "robinlaunch",
       "type": "launchpad",
@@ -326,6 +332,12 @@
       "role": "launch-factory",
       "name": "Pons factory"
     },
+    "0xa7d15a5cd49a4a9764ef23193c54f2e9479ee377": {
+      "id": "goton",
+      "type": "launchpad",
+      "role": "other",
+      "name": "GotonV4Graduator"
+    },
     "0xaa9dcd9e246b710723ebe8d3ee947ff04a29c3d1": {
       "id": "robinlaunch",
       "type": "launchpad",
@@ -362,6 +374,12 @@
       "role": "strategy",
       "name": "LBPStrategy"
     },
+    "0xc705cd4a255c6e59446ae649f8786d8e94b4ba64": {
+      "id": "goton",
+      "type": "launchpad",
+      "role": "launch-factory",
+      "name": "LaunchpadV2Factory"
+    },
     "0xc9566675b1ea42861546f3c5b74ace2c79c49572": {
       "id": "uniswap-liquidity-launcher",
       "type": "factory",
@@ -385,6 +403,12 @@
       "type": "launchpad",
       "role": "launch-factory",
       "name": "INSTANT_FACTORY"
+    },
+    "0xdb96b5d3aecc96643d2b95bec4ebce6ab6ca54ff": {
+      "id": "goton",
+      "type": "launchpad",
+      "role": "router",
+      "name": "GotonV4Router"
     },
     "0xe8cc4431adf8b5a847c113ef0c6af9043219cb37": {
       "id": "bags",
