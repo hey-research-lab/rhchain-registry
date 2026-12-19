@@ -5,7 +5,7 @@
     "chainId": 4663,
     "caip2": "eip155:4663"
   },
-  "entryCount": 27,
+  "entryCount": 28,
   "contractCount": 75,
   "entries": [
     {
@@ -694,6 +694,22 @@
       ],
       "notes": "Bitquery's trench.today API docs for Robinhood Chain name this address.",
       "addedAt": "2026-10-02"
+    },
+    {
+      "id": "hoodini-explorer",
+      "name": "hoodini explorer",
+      "type": "explorer",
+      "chainId": 4663,
+      "status": "active",
+      "contracts": [],
+      "website": "https://explorer.hoodini.sh/",
+      "docs": "https://docs.hoodini.sh/our-node.html",
+      "sources": [
+        "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-4663.json",
+        "https://docs.hoodini.sh/our-node.html"
+      ],
+      "notes": "A mainnet block explorer for chain id 4663, listed in ethereum-lists/chains (explorers, name hoodini). Its docs say it reads from its operator's own node and indexer.",
+      "addedAt": "2026-12-19"
     },
     {
       "id": "robinhood-chain-blockscout",
