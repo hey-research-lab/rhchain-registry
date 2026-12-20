@@ -174,18 +174,18 @@ are stale.
 
 ## What is in it today
 
-27 entries, 75 contract addresses: 24 added on 2026-10-02, one on 2026-10-25, one on 2026-11-11 and one on
-2026-12-13 (the npm release 0.1.1 carries the first 24, 0.2.0 the first 25):
+28 entries, 96 contract addresses: 24 added on 2026-10-02, one on 2026-10-25, one on 2026-11-11, one on 2026-12-13
+and one on 2026-12-20 (the npm release 0.1.1 carries the first 24, 0.2.0 the first 25):
 
-| Type           | Entries                                                                                                                                                                              |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| dex            | `uniswap-v2`, `uniswap-v3`, `uniswap-v4` — from Uniswap's own Robinhood Chain deployment pages                                                                                       |
-| factory        | `uniswap-liquidity-launcher` — Uniswap's Liquidity Launchpad deployments page                                                                                                        |
-| protocol       | `uniswap-universal-router`, `permit2`, `doppler`                                                                                                                                     |
-| launchpad      | `ape-store`, `bags`, `clanker`, `flap`, `flaunch`, `goton`, `hood-fun`, `klik`, `launchhood`, `letscash`, `long-xyz`, `pair-fund`, `pons`, `robinlaunch`, `robinpad`, `trench-today` |
-| explorer       | `robinhood-chain-blockscout` — from Robinhood's chain documentation                                                                                                                  |
-| infrastructure | `robinhood-chain-public-rpc` — from Robinhood's chain documentation; `blockvectra-rpc` — from BlockVectra's own quickstart                                                           |
-| locker         | `virtuallock` — from Virtuallock's own developers page                                                                                                                               |
+| Type           | Entries                                                                                                                                                                                           |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| dex            | `uniswap-v2`, `uniswap-v3`, `uniswap-v4` — from Uniswap's own Robinhood Chain deployment pages                                                                                                    |
+| factory        | `uniswap-liquidity-launcher` — Uniswap's Liquidity Launchpad deployments page                                                                                                                     |
+| protocol       | `uniswap-universal-router`, `permit2`, `doppler`                                                                                                                                                  |
+| launchpad      | `ape-store`, `bags`, `clanker`, `defiagent`, `flap`, `flaunch`, `goton`, `hood-fun`, `klik`, `launchhood`, `letscash`, `long-xyz`, `pair-fund`, `pons`, `robinlaunch`, `robinpad`, `trench-today` |
+| explorer       | `robinhood-chain-blockscout` — from Robinhood's chain documentation                                                                                                                               |
+| infrastructure | `robinhood-chain-public-rpc` — from Robinhood's chain documentation; `blockvectra-rpc` — from BlockVectra's own quickstart                                                                        |
+| locker         | `virtuallock` — from Virtuallock's own developers page                                                                                                                                            |
 
 `bridges/` and `oracles/` are empty: nothing with a public source has been submitted yet.
 
