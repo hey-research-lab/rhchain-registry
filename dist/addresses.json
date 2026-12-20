@@ -62,6 +62,12 @@
       "role": "launch-factory",
       "name": "bonding factory"
     },
+    "0x11fca675f417666d823e10d3dfd20df082f78e22": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadHolderVault"
+    },
     "0x15b9b92f59c0ecffbe4f200e35d13ceef1bcbae4": {
       "id": "virtuallock",
       "type": "locker",
@@ -73,6 +79,18 @@
       "type": "launchpad",
       "role": "launch-factory",
       "name": "Klik launcher"
+    },
+    "0x17eee12d3d6a6001ad3f4a8de5e5b6afa985f530": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadFeeSplitter"
+    },
+    "0x18cb0d34a6fbd3ebd1e480282ac52895982a4d02": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "router",
+      "name": "PairPadMultiRouter"
     },
     "0x1f7d7550b1b028f7571e69a784071f0205fd2efa": {
       "id": "uniswap-v3",
@@ -110,6 +128,12 @@
       "role": "multicall",
       "name": "UniswapInterfaceMulticall"
     },
+    "0x286f7291c8fbdb4c6206896d48c50fe92cbf68c0": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "launch-factory",
+      "name": "PairPadLaunchFactory"
+    },
     "0x2a9d79b28d506b209511792795a182e726975c76": {
       "id": "robinpad",
       "type": "launchpad",
@@ -133,6 +157,24 @@
       "type": "launchpad",
       "role": "launch-factory",
       "name": "INSTANT_GOLD_FACTORY"
+    },
+    "0x37d72b955dfd77ffe30272dced102fde1d305679": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "launch-factory",
+      "name": "PairPadMultiLaunchFactory"
+    },
+    "0x3b9d26216c05fb958b88cfef76b3677e8ea3b03c": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadFeeEscrow"
+    },
+    "0x42230a24f1238b781136eab13d6697ed28aee260": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PonsReferenceRegistry"
     },
     "0x45e213f086d721ac8baacf6875940a278399c994": {
       "id": "robinlaunch",
@@ -158,11 +200,23 @@
       "role": "launch-factory",
       "name": "direct-pool factory"
     },
+    "0x5370b3dfe081d764d274f40c42bb7d530614aaf9": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "router",
+      "name": "PairPadRouter"
+    },
     "0x58daec3116aae6d93017baaea7749052e8a04fa7": {
       "id": "uniswap-v4",
       "type": "dex",
       "role": "position-manager",
       "name": "PositionManager"
+    },
+    "0x5a91d16f5d9bf1f1f4907c1fd35fd5098b1471fe": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadBurnVault"
     },
     "0x5bd1fbe78a78fe8236fa00cf48fbeba74ae34661": {
       "id": "letscash",
@@ -181,6 +235,12 @@
       "type": "launchpad",
       "role": "launch-factory",
       "name": "hood.fun launchpad"
+    },
+    "0x619a9d00c5e0d1d3ecb0eee7329d6c568521e8ac": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadDisperseV2"
     },
     "0x62b33a039d289cbda50ebeb72fe4261449e61bcf": {
       "id": "launchhood",
@@ -230,6 +290,12 @@
       "role": "launch-factory",
       "name": "bonding factory"
     },
+    "0x70f29ff3ae2779d584e494a184fec5b1ccf1ae1c": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "locker",
+      "name": "PairPadMultiLaunchLocker"
+    },
     "0x73991a25c818bf1f1128deaab1492d45638de0d3": {
       "id": "uniswap-v3",
       "type": "dex",
@@ -271,6 +337,12 @@
       "type": "dex",
       "role": "pool-manager",
       "name": "PoolManager"
+    },
+    "0x845dfef2064d351ba45f7c64f2eb73ba06e487b8": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadLauncherToken"
     },
     "0x8660a7f019c7943b0b0a91b8e39aff3b6db6ae62": {
       "id": "pair-fund",
@@ -350,11 +422,23 @@
       "role": "launch-factory",
       "name": "LEGACY_FACTORY"
     },
+    "0xb1ac5f21f7dccf2947ef2e415c0b8ce0aafa9c01": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadQuotePricer"
+    },
     "0xb28c17b72538741590a3374127f84f79b59bbf30": {
       "id": "robinlaunch",
       "type": "launchpad",
       "role": "launch-factory",
       "name": "bonding factory"
+    },
+    "0xb46944b25d11764356f4412da91668c95673d1ff": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadMultiPositionMinter"
     },
     "0xb6eb41b28bd96461d9a97954920823a8b7042af0": {
       "id": "robinlaunch",
@@ -368,6 +452,12 @@
       "role": "launch-factory",
       "name": "direct-pool factory"
     },
+    "0xbad3d3f0dc3ccec001e8aec3eddc51edb5b97cbd": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadLaunchDeployer"
+    },
     "0xbf1ab81f7d534b2cc0da76fcf4d541322bb0e000": {
       "id": "uniswap-liquidity-launcher",
       "type": "factory",
@@ -379,6 +469,12 @@
       "type": "launchpad",
       "role": "launch-factory",
       "name": "LaunchpadV2Factory"
+    },
+    "0xc77de69bfb04c6744845b0a272ef42eeacd0a918": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadMultiReferenceRegistry"
     },
     "0xc9566675b1ea42861546f3c5b74ace2c79c49572": {
       "id": "uniswap-liquidity-launcher",
@@ -410,11 +506,29 @@
       "role": "router",
       "name": "GotonV4Router"
     },
+    "0xdcb00b9764977190627f409edf6f867d563950c4": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "locker",
+      "name": "PairPadLaunchLocker"
+    },
+    "0xdfdc7cae15516c6edc7bb1fd5be26b8fc0cd54eb": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadReferralRegistry"
+    },
     "0xe8cc4431adf8b5a847c113ef0c6af9043219cb37": {
       "id": "bags",
       "type": "launchpad",
       "role": "launch-factory",
       "name": "BagsFactory"
+    },
+    "0xe9743dcffad3d8b9c920efd5fa1406735d3c1355": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadLaunchDeployer"
     },
     "0xeb3feed2716cf0eeada05b22e67424794e1f5a80": {
       "id": "robinpad",
@@ -427,6 +541,12 @@
       "type": "protocol",
       "role": "launch-factory",
       "name": "Airlock"
+    },
+    "0xeed69d9c5caebdf4d7416d2a2a68079e6d8d2c63": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadPositionMinter"
     },
     "0xf3334192d15450cdd385c8b70e03f9a6bd9e673b": {
       "id": "uniswap-v4",
@@ -451,6 +571,12 @@
       "type": "launchpad",
       "role": "launch-factory",
       "name": "direct-pool factory"
+    },
+    "0xff93b62ed60d83af6ee8c8338b91c5b62047f246": {
+      "id": "defiagent",
+      "type": "launchpad",
+      "role": "other",
+      "name": "PairPadReferenceRegistry"
     }
   }
 }
