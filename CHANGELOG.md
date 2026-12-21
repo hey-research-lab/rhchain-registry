@@ -4,13 +4,16 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 0.3.0 — 2026-12-21
+
+The published registry carries the five entries added since 0.2.0: 30 entries, 96 contract addresses.
 
 - Data: `virtuallock` (Virtuallock's TokenLock, VestingVault and AirdropEscrow, from its own developers page), added on 2026-11-11: the first locker entry.
 - Data: `goton` (goton's launch factory, Uniswap v4 graduator, hook and router, from its own contracts page, each an exact match on Sourcify), added on 2026-12-13 by @pacong12 (#14).
 - Data: `defiagent` (DeFiAgent's launch factories, routers, lockers and the rest of its 21 contracts, from its own contracts repository's deployment page, each an exact match on Sourcify), added on 2026-12-20 by @chainloom (#16).
 - Data: `hoodini-explorer` (the hoodini block explorer, from ethereum-lists/chains and its own docs; no contracts), added on 2026-12-19 by @robert-schmidt (#15).
 - Data: `firstlight-sequencer-feed` (FirstLight's keyed sequencer feed, headers stream, transactions stream and submission endpoint, from its own docs; no contracts), added on 2026-10-27 by @idatsy (#6). Its notes follow FirstLight's docs as of 2026-12-21, which now say how keys are issued. 30 entries, 96 contract addresses.
+- Security: dependency updates, development install only. vite moves to 8.4 as a devDependency (GHSA-p4f5-76q4-ffq7; vitest takes it as a peer, which a pnpm override does not reach), and pnpm overrides move cross-spawn to 7.1 (GHSA-w3gc-668g-rf8f, GHSA-m6qr-m48x-3xhh) and minimatch to 11.0.8 or later (GHSA-c859-jr93-m5j4). Runtime dependencies are unchanged.
 
 ## 0.2.0 — 2026-11-03
 
