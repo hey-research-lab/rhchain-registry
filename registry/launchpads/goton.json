@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/registry-entry.v1.json",
+  "id": "goton",
+  "name": "goton",
+  "type": "launchpad",
+  "chainId": 4663,
+  "status": "active",
+  "contracts": [
+    {
+      "address": "0xc705CD4A255c6e59446Ae649F8786d8E94b4bA64",
+      "role": "launch-factory",
+      "name": "LaunchpadV2Factory"
+    },
+    {
+      "address": "0xA7d15A5Cd49a4a9764Ef23193c54f2e9479eE377",
+      "role": "other",
+      "name": "GotonV4Graduator"
+    },
+    {
+      "address": "0x02c618481f48159AA40C7D081B387056D0df20CC",
+      "role": "other",
+      "name": "GotonV4Hook"
+    },
+    {
+      "address": "0xdB96B5d3AEcC96643D2b95BeC4ebce6ab6ca54ff",
+      "role": "router",
+      "name": "GotonV4Router"
+    }
+  ],
+  "website": "https://goton.fun/",
+  "sources": [
+    "https://docs.goton.fun/integration/contracts",
+    "https://repo.sourcify.dev/4663/0xc705CD4A255c6e59446Ae649F8786d8E94b4bA64",
+    "https://repo.sourcify.dev/4663/0xA7d15A5Cd49a4a9764Ef23193c54f2e9479eE377",
+    "https://repo.sourcify.dev/4663/0x02c618481f48159AA40C7D081B387056D0df20CC",
+    "https://repo.sourcify.dev/4663/0xdB96B5d3AEcC96643D2b95BeC4ebce6ab6ca54ff"
+  ],
+  "notes": "The project's docs list all four addresses under Robinhood Chain (chain id 4663). Sourcify holds exact-match verified sources for each; the names come from those sources (LaunchpadV2Factory, GotonV4Graduator, GotonV4Hook, GotonV4Router).",
+  "addedAt": "2026-12-13"
+}

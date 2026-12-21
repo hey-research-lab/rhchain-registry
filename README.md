@@ -5,9 +5,9 @@ DEXes, launchpads, bridges, oracles, explorers, lockers, protocols — where eve
 public sources it rests on.
 
 [![CI](https://github.com/hey-research-lab/rhchain-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/hey-research-lab/rhchain-registry/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/node-%3E%3D18-informational.svg)](package.json)
-[![Robinhood Chain 4663](https://img.shields.io/badge/Robinhood%20Chain-4663-informational.svg)](https://robinhoodchain.blockscout.com)
+[![License: MIT](assets/badges/license-mit.svg)](LICENSE)
+[![Node](assets/badges/node-18.svg)](package.json)
+[![Robinhood Chain 4663](assets/badges/robinhood-chain-4663.svg)](https://robinhoodchain.blockscout.com)
 
 > **Registry presence ≠ Verified Builder.** A contract listed here does not prove who owns a
 > project, and inclusion is not HEY verification.
@@ -174,19 +174,20 @@ are stale.
 
 ## What is in it today
 
-24 entries, 68 contract addresses, all added on 2026-10-02:
+28 entries, 96 contract addresses: 24 added on 2026-10-02, one on 2026-10-25, one on 2026-11-11, one on 2026-12-13
+and one on 2026-12-20 (the npm release 0.1.1 carries the first 24, 0.2.0 the first 25):
 
-| Type           | Entries                                                                                                                                                                     |
-| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| dex            | `uniswap-v2`, `uniswap-v3`, `uniswap-v4` — from Uniswap's own Robinhood Chain deployment pages                                                                              |
-| factory        | `uniswap-liquidity-launcher` — Uniswap's Liquidity Launchpad deployments page                                                                                               |
-| protocol       | `uniswap-universal-router`, `permit2`, `doppler`                                                                                                                            |
-| launchpad      | `ape-store`, `bags`, `clanker`, `flap`, `flaunch`, `hood-fun`, `klik`, `launchhood`, `letscash`, `long-xyz`, `pair-fund`, `pons`, `robinlaunch`, `robinpad`, `trench-today` |
-| explorer       | `robinhood-chain-blockscout` — from Robinhood's chain documentation                                                                                                         |
-| infrastructure | `robinhood-chain-public-rpc` — from Robinhood's chain documentation                                                                                                         |
+| Type           | Entries                                                                                                                                                                                           |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| dex            | `uniswap-v2`, `uniswap-v3`, `uniswap-v4` — from Uniswap's own Robinhood Chain deployment pages                                                                                                    |
+| factory        | `uniswap-liquidity-launcher` — Uniswap's Liquidity Launchpad deployments page                                                                                                                     |
+| protocol       | `uniswap-universal-router`, `permit2`, `doppler`                                                                                                                                                  |
+| launchpad      | `ape-store`, `bags`, `clanker`, `defiagent`, `flap`, `flaunch`, `goton`, `hood-fun`, `klik`, `launchhood`, `letscash`, `long-xyz`, `pair-fund`, `pons`, `robinlaunch`, `robinpad`, `trench-today` |
+| explorer       | `robinhood-chain-blockscout` — from Robinhood's chain documentation                                                                                                                               |
+| infrastructure | `robinhood-chain-public-rpc` — from Robinhood's chain documentation; `blockvectra-rpc` — from BlockVectra's own quickstart                                                                        |
+| locker         | `virtuallock` — from Virtuallock's own developers page                                                                                                                                            |
 
-`bridges/`, `oracles/` and `lockers/` are empty: nothing with a public source has been
-submitted yet.
+`bridges/` and `oracles/` are empty: nothing with a public source has been submitted yet.
 
 The launchpad entries started from the factory list in HEY Research Lab's public source code,
 each re-checked against a public page that names the address. Where the public evidence is a
@@ -195,7 +196,7 @@ web app's own JavaScript, the source is the app's URL and the notes say so. Laun
 
 **Left out until someone can cite a public source** (contributions welcome):
 
-- Robinhood's stock-token factory. Robinhood's documentation describes a Stock Token API that
+- Robinhood's Stock Token factory. Robinhood's documentation describes a Stock Token API that
   lists token deployments, but no public page found names a factory contract.
 - A third hood.fun launch contract, the EasyA Kickstart and Hoodit launchers, a newer Long.xyz
   factory proxy and the Pons launch-and-buy router: HEY's own research reads them from the
@@ -230,6 +231,8 @@ partnered with Robinhood Markets, Inc. or Robinhood Chain.
 See [SECURITY.md](SECURITY.md). The package reads only the files you point the validator at,
 never fetches any URL (the URLs in entries are data, not something it opens), never runs a
 child process and has two runtime dependencies (`zod`, `@noble/hashes` for EIP-55).
+
+HEY Research Lab also reviews other projects' code and reports what it finds privately first: [security credits](https://github.com/hey-research-lab#security-credits).
 
 ## Contributing
 
