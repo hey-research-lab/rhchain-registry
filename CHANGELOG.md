@@ -8,7 +8,9 @@ All notable changes to this project are documented here. The format follows
 
 - Data: `virtuallock` (Virtuallock's TokenLock, VestingVault and AirdropEscrow, from its own developers page), added on 2026-11-11: the first locker entry.
 - Data: `goton` (goton's launch factory, Uniswap v4 graduator, hook and router, from its own contracts page, each an exact match on Sourcify), added on 2026-12-13 by @pacong12 (#14).
-- Data: `defiagent` (DeFiAgent's launch factories, routers, lockers and the rest of its 21 contracts, from its own contracts repository's deployment page, each an exact match on Sourcify), added on 2026-12-20 by @chainloom (#16). 28 entries, 96 contract addresses.
+- Data: `defiagent` (DeFiAgent's launch factories, routers, lockers and the rest of its 21 contracts, from its own contracts repository's deployment page, each an exact match on Sourcify), added on 2026-12-20 by @chainloom (#16).
+- Data: `hoodini-explorer` (the hoodini block explorer, from ethereum-lists/chains and its own docs; no contracts), added on 2026-12-19 by @robert-schmidt (#15).
+- Data: `firstlight-sequencer-feed` (FirstLight's keyed sequencer feed, headers stream, transactions stream and submission endpoint, from its own docs; no contracts), added on 2026-10-27 by @idatsy (#6). Its notes follow FirstLight's docs as of 2026-12-21, which now say how keys are issued. 30 entries, 96 contract addresses.
 
 ## 0.2.0 — 2026-11-03
 

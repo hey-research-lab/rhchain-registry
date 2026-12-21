@@ -174,8 +174,8 @@ are stale.
 
 ## What is in it today
 
-28 entries, 96 contract addresses: 24 added on 2026-10-02, one on 2026-10-25, one on 2026-11-11, one on 2026-12-13
-and one on 2026-12-20 (the npm release 0.1.1 carries the first 24, 0.2.0 the first 25):
+30 entries, 96 contract addresses: 24 added on 2026-10-02, then one each on 2026-10-25, 2026-10-27, 2026-11-11,
+2026-12-13, 2026-12-19 and 2026-12-20 (the npm release 0.1.1 carries the first 24, 0.2.0 the first 25):
 
 | Type           | Entries                                                                                                                                                                                           |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -183,8 +183,8 @@ and one on 2026-12-20 (the npm release 0.1.1 carries the first 24, 0.2.0 the fir
 | factory        | `uniswap-liquidity-launcher` — Uniswap's Liquidity Launchpad deployments page                                                                                                                     |
 | protocol       | `uniswap-universal-router`, `permit2`, `doppler`                                                                                                                                                  |
 | launchpad      | `ape-store`, `bags`, `clanker`, `defiagent`, `flap`, `flaunch`, `goton`, `hood-fun`, `klik`, `launchhood`, `letscash`, `long-xyz`, `pair-fund`, `pons`, `robinlaunch`, `robinpad`, `trench-today` |
-| explorer       | `robinhood-chain-blockscout` — from Robinhood's chain documentation                                                                                                                               |
-| infrastructure | `robinhood-chain-public-rpc` — from Robinhood's chain documentation; `blockvectra-rpc` — from BlockVectra's own quickstart                                                                        |
+| explorer       | `robinhood-chain-blockscout` — from Robinhood's chain documentation; `hoodini-explorer` — from ethereum-lists/chains and its own docs                                                             |
+| infrastructure | `robinhood-chain-public-rpc` — from Robinhood's chain documentation; `blockvectra-rpc` — from BlockVectra's own quickstart; `firstlight-sequencer-feed` — from FirstLight's own docs              |
 | locker         | `virtuallock` — from Virtuallock's own developers page                                                                                                                                            |
 
 `bridges/` and `oracles/` are empty: nothing with a public source has been submitted yet.
