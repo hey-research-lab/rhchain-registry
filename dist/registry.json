@@ -5,8 +5,8 @@
     "chainId": 4663,
     "caip2": "eip155:4663"
   },
-  "entryCount": 28,
-  "contractCount": 75,
+  "entryCount": 29,
+  "contractCount": 96,
   "entries": [
     {
       "id": "uniswap-liquidity-launcher",
@@ -258,6 +258,135 @@
       ],
       "notes": "The factory ships in the clanker.world web app JavaScript, and Bitquery's Robinhood Chain launch docs name it for Clanker.",
       "addedAt": "2026-10-02"
+    },
+    {
+      "id": "defiagent",
+      "name": "DeFiAgent",
+      "type": "launchpad",
+      "chainId": 4663,
+      "status": "active",
+      "contracts": [
+        {
+          "address": "0x286f7291c8fbdb4c6206896d48c50fe92cbf68c0",
+          "role": "launch-factory",
+          "name": "PairPadLaunchFactory"
+        },
+        {
+          "address": "0x37d72b955dfd77ffe30272dced102fde1d305679",
+          "role": "launch-factory",
+          "name": "PairPadMultiLaunchFactory"
+        },
+        {
+          "address": "0x5370b3dfe081d764d274f40c42bb7d530614aaf9",
+          "role": "router",
+          "name": "PairPadRouter"
+        },
+        {
+          "address": "0x18cb0d34a6fbd3ebd1e480282ac52895982a4d02",
+          "role": "router",
+          "name": "PairPadMultiRouter"
+        },
+        {
+          "address": "0xdcb00b9764977190627f409edf6f867d563950c4",
+          "role": "locker",
+          "name": "PairPadLaunchLocker"
+        },
+        {
+          "address": "0x70f29ff3ae2779d584e494a184fec5b1ccf1ae1c",
+          "role": "locker",
+          "name": "PairPadMultiLaunchLocker"
+        },
+        {
+          "address": "0xeed69d9c5caebdf4d7416d2a2a68079e6d8d2c63",
+          "role": "other",
+          "name": "PairPadPositionMinter"
+        },
+        {
+          "address": "0xb46944b25d11764356f4412da91668c95673d1ff",
+          "role": "other",
+          "name": "PairPadMultiPositionMinter"
+        },
+        {
+          "address": "0xe9743dcffad3d8b9c920efd5fa1406735d3c1355",
+          "role": "other",
+          "name": "PairPadLaunchDeployer"
+        },
+        {
+          "address": "0xbad3d3f0dc3ccec001e8aec3eddc51edb5b97cbd",
+          "role": "other",
+          "name": "PairPadLaunchDeployer"
+        },
+        {
+          "address": "0xff93b62ed60d83af6ee8c8338b91c5b62047f246",
+          "role": "other",
+          "name": "PairPadReferenceRegistry"
+        },
+        {
+          "address": "0x42230a24f1238b781136eab13d6697ed28aee260",
+          "role": "other",
+          "name": "PonsReferenceRegistry"
+        },
+        {
+          "address": "0xc77de69bfb04c6744845b0a272ef42eeacd0a918",
+          "role": "other",
+          "name": "PairPadMultiReferenceRegistry"
+        },
+        {
+          "address": "0xb1ac5f21f7dccf2947ef2e415c0b8ce0aafa9c01",
+          "role": "other",
+          "name": "PairPadQuotePricer"
+        },
+        {
+          "address": "0x3b9d26216c05fb958b88cfef76b3677e8ea3b03c",
+          "role": "other",
+          "name": "PairPadFeeEscrow"
+        },
+        {
+          "address": "0x17eee12d3d6a6001ad3f4a8de5e5b6afa985f530",
+          "role": "other",
+          "name": "PairPadFeeSplitter"
+        },
+        {
+          "address": "0x11fca675f417666d823e10d3dfd20df082f78e22",
+          "role": "other",
+          "name": "PairPadHolderVault"
+        },
+        {
+          "address": "0x5a91d16f5d9bf1f1f4907c1fd35fd5098b1471fe",
+          "role": "other",
+          "name": "PairPadBurnVault"
+        },
+        {
+          "address": "0x619a9d00c5e0d1d3ecb0eee7329d6c568521e8ac",
+          "role": "other",
+          "name": "PairPadDisperseV2"
+        },
+        {
+          "address": "0xdfdc7cae15516c6edc7bb1fd5be26b8fc0cd54eb",
+          "role": "other",
+          "name": "PairPadReferralRegistry"
+        },
+        {
+          "address": "0x845dfef2064d351ba45f7c64f2eb73ba06e487b8",
+          "role": "other",
+          "name": "PairPadLauncherToken"
+        }
+      ],
+      "website": "https://defiagent.ai/",
+      "docs": "https://github.com/DeFiAgentAI/contracts/blob/main/docs/deployment.md",
+      "sources": [
+        "https://github.com/DeFiAgentAI/contracts/blob/main/docs/deployment.md",
+        "https://github.com/DeFiAgentAI/contracts/blob/main/contracts/broadcast/AgentStack.s.sol/4663/run-latest.json",
+        "https://repo.sourcify.dev/4663/0x286F7291C8fBdb4C6206896d48c50fe92CbF68c0",
+        "https://repo.sourcify.dev/4663/0x37d72b955Dfd77FFE30272DcEd102fDE1D305679",
+        "https://repo.sourcify.dev/4663/0x5370b3Dfe081D764d274f40C42Bb7D530614aAf9",
+        "https://repo.sourcify.dev/4663/0x18CB0D34a6FbD3EbD1E480282Ac52895982a4D02",
+        "https://repo.sourcify.dev/4663/0xdCB00B9764977190627F409eDf6f867D563950C4",
+        "https://repo.sourcify.dev/4663/0x70f29FF3aE2779D584E494A184Fec5b1CcF1aE1c",
+        "https://repo.sourcify.dev/4663/0x845dfEF2064D351BA45F7c64f2EB73ba06E487b8"
+      ],
+      "notes": "The project's public contracts repository lists all 21 addresses under Robinhood Chain (chain id 4663) in docs/deployment.md; they were deployed on 2026-12-14 (ReferralRegistry on 2026-12-16). Sourcify holds exact-match sources for each; names come from those sources. Each launch is a Uniswap v4 pool whose position is held by a locker. The source is based on par's MIT contracts; the changes are listed in the repository's docs/security-review.md.",
+      "addedAt": "2026-12-20"
     },
     {
       "id": "flap",

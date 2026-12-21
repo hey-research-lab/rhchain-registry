@@ -7,7 +7,8 @@ All notable changes to this project are documented here. The format follows
 ## Unreleased
 
 - Data: `virtuallock` (Virtuallock's TokenLock, VestingVault and AirdropEscrow, from its own developers page), added on 2026-11-11: the first locker entry.
-- Data: `goton` (goton's launch factory, Uniswap v4 graduator, hook and router, from its own contracts page, each an exact match on Sourcify), added on 2026-12-13 by @pacong12 (#14). 27 entries, 75 contract addresses.
+- Data: `goton` (goton's launch factory, Uniswap v4 graduator, hook and router, from its own contracts page, each an exact match on Sourcify), added on 2026-12-13 by @pacong12 (#14).
+- Data: `defiagent` (DeFiAgent's launch factories, routers, lockers and the rest of its 21 contracts, from its own contracts repository's deployment page, each an exact match on Sourcify), added on 2026-12-20 by @chainloom (#16). 28 entries, 96 contract addresses.
 
 ## 0.2.0 — 2026-11-03
 
